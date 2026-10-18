@@ -41,6 +41,7 @@
         <owl:imports rdf:resource="http://purl.obolibrary.org/obo/ontorat_ogggo_dis_CC.owl"/>
         <owl:imports rdf:resource="http://purl.obolibrary.org/obo/ontorat_prmondo.owl"/>
         <owl:imports rdf:resource="http://purl.obolibrary.org/obo/opmi.owl"/>
+        <owl:imports rdf:resource="http://purl.obolibrary.org/obo/ktao/CL_import.owl"/>
         <owl:imports rdf:resource="http://purl.obolibrary.org/obo/ktao/GO_import.owl"/>
         <owl:imports rdf:resource="http://purl.obolibrary.org/obo/ktao/HP_import.owl"/>
         <owl:imports rdf:resource="http://purl.obolibrary.org/obo/ktao/MONDO_import.owl"/>
@@ -69,20 +70,47 @@
         <dc:creator xml:lang="en">Edison Ong</dc:creator>
         <dc:creator>Ghida Arnous</dc:creator>
         <dc:creator>Jennifer Schaub</dc:creator>
-        <dc:creator>Lia Papageorge</dc:creator>
-        <dc:creator xml:lang="en">Ling Wan</dc:creator>
-        <dc:creator>Yingtong Liu</dc:creator>
-        <dc:creator xml:lang="en">Yongqun &quot;Oliver&quot; He</dc:creator>
         <dc:creator>Jens Hansen</dc:creator>
         <dc:creator>Jie Zheng</dc:creator>
+        <dc:creator>Lia Papageorge</dc:creator>
+        <dc:creator xml:lang="en">Ling Wan</dc:creator>
         <dc:creator>Ravi Iyengar</dc:creator>
-        <dc:date xml:lang="en">2026-10-14</dc:date>
+        <dc:creator>Yingtong Liu</dc:creator>
+        <dc:creator xml:lang="en">Yongqun &quot;Oliver&quot; He</dc:creator>
+        <dc:date xml:lang="en">2026-10-18</dc:date>
         <dc:description xml:lang="en">KTAO (Kidney Tissue Atlas Ontology) is a community-based biomedical ontology. Its development is supported by the NIH-NIDDK supported Kidney Precision Medicine Project (KPMP).</dc:description>
         <dc:format xml:lang="en">OWL-DL</dc:format>
         <dc:subject xml:lang="en">KTAO: A biomedical ontology that represents kidney tissue atlas.</dc:subject>
         <dc:title xml:lang="en">KTAO: Kidney Tissue Atlas Ontology</dc:title>
-        <owl:versionInfo xml:lang="en">Vision Release: 1.0.134</owl:versionInfo>
+        <owl:versionInfo xml:lang="en">Vision Release: 1.0.135</owl:versionInfo>
     </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/KTAO_0000075 -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.obolibrary.org/obo/KTAO_0000075">
+        <rdfs:label xml:lang="en">Distinct markers</rdfs:label>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/KTAO_0000076 -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.obolibrary.org/obo/KTAO_0000076">
+        <rdfs:label xml:lang="en">Additional markers</rdfs:label>
+    </owl:AnnotationProperty>
     
 
 
@@ -790,6 +818,7 @@
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/KTAO_0000055">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/KTAO_0000054"/>
+        <obo:IAO_0000119>https://pmc.ncbi.nlm.nih.gov/articles/PMC10356613/</obo:IAO_0000119>
         <rdfs:label xml:lang="en">failed-repair state of renal tubule</rdfs:label>
     </owl:Class>
     
@@ -801,6 +830,7 @@
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/KTAO_0000054"/>
         <obo:IAO_0000115>A kidney cell state that reflects the cell is adapting to its altered environment.</obo:IAO_0000115>
         <obo:IAO_0000117>Alexander Diehl, Nikki Bonevich, Avi Rosenberg, Jens Hansen, Jie Zheng, Leo Yeh, Oliver He, Suman Setty</obo:IAO_0000117>
+        <obo:IAO_0000119>https://pubmed.ncbi.nlm.nih.gov/37468583/</obo:IAO_0000119>
         <rdfs:label xml:lang="en">adaptive kidney cell state</rdfs:label>
     </owl:Class>
     
@@ -810,6 +840,7 @@
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/KTAO_0000057">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/KTAO_0000054"/>
+        <obo:IAO_0000119>https://pmc.ncbi.nlm.nih.gov/articles/PMC10356613/</obo:IAO_0000119>
         <rdfs:label xml:lang="en">degenerative kidney cell state</rdfs:label>
     </owl:Class>
     
@@ -819,6 +850,7 @@
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/KTAO_0000058">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/KTAO_0000054"/>
+        <obo:IAO_0000119>https://pmc.ncbi.nlm.nih.gov/articles/PMC10356613/</obo:IAO_0000119>
         <rdfs:label xml:lang="en">maladaptive kidney cell state</rdfs:label>
     </owl:Class>
     
@@ -828,6 +860,7 @@
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/KTAO_0000059">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/KTAO_0000054"/>
+        <obo:IAO_0000119>https://pmc.ncbi.nlm.nih.gov/articles/PMC10356613/</obo:IAO_0000119>
         <rdfs:label xml:lang="en">transitional kidney cell state</rdfs:label>
     </owl:Class>
     
@@ -837,34 +870,7 @@
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/KTAO_0000060">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000040"/>
-        <rdfs:label xml:lang="en">cell cluster</rdfs:label>
-    </owl:Class>
-    
-
-
-    <!-- http://purl.obolibrary.org/obo/KTAO_0000061 -->
-
-    <owl:Class rdf:about="http://purl.obolibrary.org/obo/KTAO_0000061">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CL_1000497"/>
-        <rdfs:label xml:lang="en">PT</rdfs:label>
-    </owl:Class>
-    
-
-
-    <!-- http://purl.obolibrary.org/obo/KTAO_0000062 -->
-
-    <owl:Class rdf:about="http://purl.obolibrary.org/obo/KTAO_0000062">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/KTAO_0000061"/>
-        <rdfs:label xml:lang="en">PT1</rdfs:label>
-    </owl:Class>
-    
-
-
-    <!-- http://purl.obolibrary.org/obo/KTAO_0000063 -->
-
-    <owl:Class rdf:about="http://purl.obolibrary.org/obo/KTAO_0000063">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/KTAO_0000062"/>
-        <rdfs:label xml:lang="en">aPT1</rdfs:label>
+        <rdfs:label xml:lang="en">kidney cell gene expression cluster</rdfs:label>
     </owl:Class>
     
 
@@ -904,6 +910,104 @@
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/KTAO_0000056"/>
         <obo:IAO_0000117>Oliver He, Jens Hansen, Ravi Iyengar, Jie Zheng</obo:IAO_0000117>
         <rdfs:label xml:lang="en">adaptive endothelial kidney cell state</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/KTAO_0000068 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/KTAO_0000068">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CL_4030009"/>
+        <obo:IAO_0000118>dPT-S1</obo:IAO_0000118>
+        <obo:IAO_0000118>degenererative epithelial cell of proximal tubule segment 1</obo:IAO_0000118>
+        <obo:IAO_0000119>https://www.biorxiv.org/content/10.1101/2025.09.26.678707v2</obo:IAO_0000119>
+        <rdfs:label xml:lang="en">degenererative PT-S1 cell</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/KTAO_0000069 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/KTAO_0000069">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CL_4030009"/>
+        <obo:IAO_0000118>Proximal Tubule Epithelial Cell Segment 1 (adaptive/maladaptive)</obo:IAO_0000118>
+        <obo:IAO_0000118>aPT1</obo:IAO_0000118>
+        <obo:IAO_0000119>https://www.biorxiv.org/content/10.1101/2025.09.26.678707v2</obo:IAO_0000119>
+        <obo:KTAO_0000075>PTCHD4; VCAM1, CCL2, BIRC3, ICAM1, FSTL3, RELB; VCAM1, DCC, SLC9A9, FAM135B, COL23A1</obo:KTAO_0000075>
+        <obo:KTAO_0000076>LRP2, CUBN; LRP2, CUBN, ITGB8</obo:KTAO_0000076>
+        <rdfs:label xml:lang="en">adaptive/maladaptive PT-S1 cell</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/KTAO_0000070 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/KTAO_0000070">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CL_4030010"/>
+        <obo:IAO_0000118>Proximal Tubule Epithelial Cell Segment 1/Segment 2 (failed repair)</obo:IAO_0000118>
+        <obo:IAO_0000118>frPT-S2</obo:IAO_0000118>
+        <obo:IAO_0000119>https://www.biorxiv.org/content/10.1101/2025.09.26.678707v2</obo:IAO_0000119>
+        <rdfs:label xml:lang="en">PT-S2 cell of failed repair</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/KTAO_0000071 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/KTAO_0000071">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CL_4030010"/>
+        <obo:IAO_0000118>Proximal Tubule Epithelial Cell Segment 2 (adaptive/maladaptive)</obo:IAO_0000118>
+        <obo:IAO_0000118>dPT-S2</obo:IAO_0000118>
+        <obo:IAO_0000119>https://www.biorxiv.org/content/10.1101/2025.09.26.678707v2</obo:IAO_0000119>
+        <rdfs:label xml:lang="en">adaptive/maladaptive PT-S2 cell</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/KTAO_0000072 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/KTAO_0000072">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CL_4030011"/>
+        <obo:IAO_0000118>Proximal Tubule Epithelial Cell Segment 3 (adaptive/maladaptive)</obo:IAO_0000118>
+        <obo:IAO_0000118>aPT-S3</obo:IAO_0000118>
+        <obo:IAO_0000119>https://www.biorxiv.org/content/10.1101/2025.09.26.678707v2</obo:IAO_0000119>
+        <rdfs:label xml:lang="en">adaptive/maladaptive PT-S3 cell</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/KTAO_0000073 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/KTAO_0000073">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CL_4030011"/>
+        <obo:IAO_0000118>Proximal Tubule Epithelial Cell Segment 3 (degenerative)</obo:IAO_0000118>
+        <obo:IAO_0000118>dPT-S3</obo:IAO_0000118>
+        <obo:IAO_0000119>https://www.biorxiv.org/content/10.1101/2025.09.26.678707v2</obo:IAO_0000119>
+        <rdfs:label xml:lang="en">degenerative PT-S3 cell</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/KTAO_0000074 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/KTAO_0000074">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CL_4030011"/>
+        <obo:IAO_0000118>Proximal Tubule Epithelial Cell Segment 3 (failed repair)</obo:IAO_0000118>
+        <obo:IAO_0000118>frPT-S3</obo:IAO_0000118>
+        <obo:IAO_0000119>https://www.biorxiv.org/content/10.1101/2025.09.26.678707v2</obo:IAO_0000119>
+        <rdfs:label xml:lang="en">PT-S3 cell of failed repair</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/KTAO_0000077 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/KTAO_0000077">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/KTAO_0000054"/>
+        <obo:IAO_0000115>A kidney cell state that reflects the cell is adapting to its altered environment.</obo:IAO_0000115>
+        <obo:IAO_0000117>Alexander Diehl, Nikki Bonevich, Avi Rosenberg, Jens Hansen, Jie Zheng, Leo Yeh, Oliver He, Suman Setty</obo:IAO_0000117>
+        <obo:IAO_0000119>https://pubmed.ncbi.nlm.nih.gov/37468583/</obo:IAO_0000119>
+        <rdfs:label xml:lang="en">cycling kidney cell state</rdfs:label>
     </owl:Class>
     
 

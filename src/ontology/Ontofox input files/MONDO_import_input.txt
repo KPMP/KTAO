@@ -17,11 +17,11 @@ includeAllChildren
 
 
 #chronic kidney disease Yingtong added total 5, 5/1/2021
-http://purl.obolibrary.org/obo/MONDO_0005016
-http://purl.obolibrary.org/obo/MONDO_0005300
-http://purl.obolibrary.org/obo/MONDO_0005342
-http://purl.obolibrary.org/obo/MONDO_0005510
-http://purl.obolibrary.org/obo/MONDO_0024633
+http://purl.obolibrary.org/obo/MONDO_0005016 # diabetic kidney disease
+http://purl.obolibrary.org/obo/MONDO_0005300 # chronic kidney disease 
+http://purl.obolibrary.org/obo/MONDO_0005342 # IgA glomerulonephritis 
+http://purl.obolibrary.org/obo/MONDO_0005510 # hydronephrosis
+http://purl.obolibrary.org/obo/MONDO_0024633 # hypertensive nephropathy 
 
 
 [Top level source term URIs and target direct superclass URIs]
